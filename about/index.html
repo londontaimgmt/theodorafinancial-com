@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About London Theodora | Palos Verdes Financial Advisor | New York Life</title>
+<meta name="description" content="Meet London Theodora — Palos Verdes-raised, faith-driven New York Life financial professional serving South Bay families and business owners.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#002855;--navy-deep:#001a3a;--gold:#C8A951;--gold-light:#e0c97a;--cream:#f7f3ec;--ink:#0a0f1d;--mute:#8a93a6;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;}
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.2;letter-spacing:-0.01em;}
+a{color:inherit;text-decoration:none;}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 48px;display:flex;justify-content:space-between;align-items:center;background:rgba(0,26,58,0.97);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,169,81,0.18);}
+.brand{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#fff;}
+.brand span{color:var(--gold);}
+.nav-links{display:flex;gap:36px;align-items:center;}
+.nav-links a{color:#dfe5ef;font-size:14px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;transition:color .2s;}
+.nav-links a:hover,.nav-links a.active{color:var(--gold);}
+.nav-cta{background:var(--gold);color:var(--navy-deep)!important;padding:11px 22px;border-radius:2px;font-weight:600;text-transform:none!important;}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 32px;font-size:15px;font-weight:600;border-radius:2px;transition:all .25s;border:none;cursor:pointer;}
+.btn-gold{background:var(--gold);color:var(--navy-deep);}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 12px 30px rgba(200,169,81,0.25);}
+
+.page-hero{background:linear-gradient(135deg,#001a3a 0%,#002855 100%);padding:170px 48px 90px;color:#fff;text-align:center;position:relative;overflow:hidden;}
+.page-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at top,rgba(200,169,81,0.13),transparent 60%);}
+.page-hero-inner{position:relative;z-index:2;max-width:840px;margin:0 auto;}
+.eyebrow-gold{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:22px;}
+.page-hero h1{font-size:clamp(42px,5.6vw,72px);margin-bottom:24px;color:#fff;}
+.page-hero h1 em{font-style:italic;color:var(--gold);font-weight:400;}
+.page-hero p{font-size:19px;color:#cfd5e2;max-width:680px;margin:0 auto;line-height:1.65;}
+
+section{padding:100px 48px;}
+.story{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1.4fr;gap:80px;align-items:start;}
+.portrait{position:sticky;top:120px;aspect-ratio:3/4;background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);border-radius:4px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Playfair Display',serif;font-size:160px;font-weight:300;box-shadow:0 30px 70px rgba(0,26,58,0.18);position:relative;}
+.portrait::after{content:"";position:absolute;inset:18px;border:1px solid rgba(200,169,81,0.3);border-radius:4px;}
+.story-body h2{font-size:42px;color:var(--navy);margin-bottom:24px;}
+.story-body h3{font-size:26px;color:var(--navy);margin:40px 0 14px;}
+.story-body p{font-size:17px;color:#3d4658;margin-bottom:18px;line-height:1.8;}
+.story-body p.lead{font-size:20px;color:var(--navy);font-family:'Playfair Display',serif;font-style:italic;font-weight:400;line-height:1.5;border-left:3px solid var(--gold);padding-left:22px;margin-bottom:28px;}
+
+.timeline{background:var(--cream);}
+.timeline-inner{max-width:1100px;margin:0 auto;}
+.section-head{text-align:center;margin-bottom:60px;}
+.section-head .eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--navy);font-weight:600;margin-bottom:16px;}
+.section-head h2{font-size:44px;color:var(--navy);margin-bottom:14px;}
+.section-head p{color:#566075;font-size:17px;max-width:600px;margin:0 auto;}
+.tl{position:relative;padding-left:40px;}
+.tl::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:linear-gradient(to bottom,var(--gold),rgba(200,169,81,0.15));}
+.tl-item{position:relative;padding-bottom:42px;}
+.tl-item::before{content:"";position:absolute;left:-37px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--gold);border:3px solid var(--cream);box-shadow:0 0 0 2px var(--gold);}
+.tl-year{font-family:'Playfair Display',serif;font-size:22px;color:var(--gold);font-weight:700;margin-bottom:4px;}
+.tl-item h4{font-size:22px;color:var(--navy);margin-bottom:8px;font-family:'Playfair Display',serif;}
+.tl-item p{color:#465065;line-height:1.7;}
+
+.values{background:var(--navy);color:#fff;}
+.values .section-head h2{color:#fff;}
+.values .section-head .eyebrow{color:var(--gold);}
+.values .section-head p{color:#b3bccd;}
+.val-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;}
+.val{background:rgba(255,255,255,0.04);border:1px solid rgba(200,169,81,0.18);padding:36px 28px;border-radius:4px;text-align:center;}
+.val-letter{font-family:'Playfair Display',serif;font-size:54px;color:var(--gold);line-height:1;margin-bottom:12px;}
+.val h4{color:#fff;font-size:20px;margin-bottom:10px;}
+.val p{color:#b3bccd;font-size:14px;line-height:1.65;}
+
+.credentials{background:#fff;}
+.cred-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.cred-inner h2{font-size:42px;color:var(--navy);margin-bottom:22px;}
+.cred-inner p{color:#3d4658;font-size:17px;line-height:1.75;margin-bottom:18px;}
+.cred-list{list-style:none;padding:0;margin-top:28px;}
+.cred-list li{padding:14px 0;border-bottom:1px solid #eee;display:flex;align-items:center;gap:14px;color:#3d4658;font-weight:500;}
+.cred-list li::before{content:"\2713";color:var(--gold);font-weight:700;font-size:18px;}
+.nyl-badge{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);padding:60px;border-radius:6px;color:#fff;text-align:center;}
+.nyl-badge .big{font-family:'Playfair Display',serif;font-size:80px;color:var(--gold);line-height:1;margin-bottom:12px;}
+.nyl-badge h3{color:#fff;font-size:24px;margin-bottom:10px;}
+.nyl-badge p{color:#cfd5e2;font-size:15px;}
+
+.cta-band{background:var(--navy-deep);padding:90px 48px;text-align:center;color:#fff;}
+.cta-band h2{font-size:42px;margin-bottom:20px;color:#fff;}
+.cta-band p{color:#cfd5e2;font-size:18px;margin-bottom:32px;max-width:600px;margin-left:auto;margin-right:auto;}
+
+footer{background:#000814;color:#9ba6bd;padding:60px 48px 30px;}
+.foot-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.06);}
+.foot-inner h4{color:#fff;font-family:'Inter',sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px;}
+.foot-inner ul{list-style:none;}
+.foot-inner ul li{padding:6px 0;font-size:14px;}
+.foot-brand{font-family:'Playfair Display',serif;color:#fff;font-size:22px;margin-bottom:14px;}
+.foot-brand span{color:var(--gold);}
+.foot-bottom{max-width:1240px;margin:0 auto;padding-top:24px;display:flex;justify-content:space-between;font-size:12px;color:#6a738a;flex-wrap:wrap;gap:14px;}
+.reveal{opacity:0;transform:translateY(28px);transition:all .9s cubic-bezier(.16,.84,.36,1);}
+.reveal.in{opacity:1;transform:translateY(0);}
+
+@media (max-width:980px){
+.nav{padding:14px 22px;}.nav-links a:not(.nav-cta){display:none;}
+.page-hero{padding:130px 22px 60px;}
+section{padding:60px 22px;}
+.story{grid-template-columns:1fr;gap:40px;}.portrait{position:relative;top:0;font-size:100px;}
+.val-grid{grid-template-columns:1fr 1fr;}
+.cred-inner{grid-template-columns:1fr;gap:40px;}
+.foot-inner{grid-template-columns:1fr 1fr;gap:30px;}
+.cta-band{padding:60px 22px;}.cta-band h2{font-size:30px;}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">Theodora<span>.</span>Financial</a>
+  <div class="nav-links">
+    <a href="/">Home</a>
+    <a href="/about/" class="active">About</a>
+    <a href="/services/">Services</a>
+    <a href="/contact/">Contact</a>
+    <a href="/contact/" class="nav-cta">Book Consultation</a>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <div class="eyebrow-gold">About London Theodora</div>
+    <h1>Raised here. <em>Rooted here.</em><br>Accountable to the families I serve.</h1>
+    <p>This profession is too important to be transactional. My work is built on three things: faith, family, and the conviction that no one should lose what they've worked for because nobody helped them plan.</p>
+  </div>
+</header>
+
+<section>
+  <div class="story">
+    <div class="portrait reveal">LT</div>
+    <div class="story-body reveal">
+      <div class="eyebrow-gold" style="color:var(--navy);">My story</div>
+      <h2>The reason I do this work.</h2>
+      <p class="lead">"You don't really understand what insurance is for until you watch a family go through what it was supposed to prevent. I watched. I decided to do something about it."</p>
+      <p>I was raised in the South Bay &mdash; Palos Verdes Peninsula, with summers in Redondo and weekends at every church potluck and Little League field my parents could drag me to. My family wasn't wealthy, but they were disciplined. They taught me that money is a tool for taking care of the people God puts in your life, and that taking care of people is a practice, not a slogan.</p>
+      <p>I came into financial services after watching three families close to mine navigate loss without a plan. One was a widow left to figure out a mortgage and two college tuitions on her own. One was a small business owner whose buy-sell agreement existed on a napkin. One was a parent whose retirement got crushed because they'd never run the math on what "comfortable" actually cost. None of those outcomes were inevitable. All of them were preventable.</p>
+      <h3>Why New York Life</h3>
+      <p>I chose New York Life because for 180 years they've done one thing: kept promises. They're a mutual company &mdash; meaning the policyholders are the owners. There are no Wall Street shareholders pulling decisions in directions that hurt the people I serve. They have the highest financial strength ratings issued by all four major rating agencies. They've paid dividends to policyholders every single year since 1854. That's the kind of partner I want behind the work I'm doing for your family.</p>
+      <h3>How I work</h3>
+      <p>I run a slow practice on purpose. My first meeting is almost always 60-90 minutes of questions, with very little of me talking. If we work together, we build a plan that fits your life &mdash; not the one a software wizard spits out, and not the one that pays me the most. I'd rather lose a sale than place coverage you don't understand or won't be able to sustain.</p>
+      <h3>Outside the office</h3>
+      <p>I'm active in my local church community. I serve on volunteer committees focused on financial literacy for first-generation families. I read more than I should, run on the Esplanade most mornings, and try (with mixed success) to keep my Sundays sacred for the people in my life.</p>
+    </div>
+  </div>
+</section>
+
+<section class="timeline">
+  <div class="timeline-inner">
+    <div class="section-head reveal">
+      <div class="eyebrow">Milestones</div>
+      <h2>The path here.</h2>
+      <p>A career built deliberately &mdash; one credential, one client, one promise kept at a time.</p>
+    </div>
+    <div class="tl">
+      <div class="tl-item reveal"><div class="tl-year">Early years</div><h4>Raised on the Peninsula</h4><p>Grew up in Palos Verdes. Faith-based household. Public school + community sports. Learned early that money problems are usually planning problems.</p></div>
+      <div class="tl-item reveal"><div class="tl-year">University</div><h4>Business &amp; finance studies</h4><p>Focused on finance, behavioral economics, and the practical side of how families actually make money decisions versus how the textbooks say they should.</p></div>
+      <div class="tl-item reveal"><div class="tl-year">First role</div><h4>Entered financial services</h4><p>Began in client-facing financial work. Quickly realized advisory was where I could do the most good. Spent every spare hour studying for licensing.</p></div>
+      <div class="tl-item reveal"><div class="tl-year">Licensing</div><h4>SIE &amp; life/health licensure</h4><p>Securities Industry Essentials exam passed. State Life, Accident &amp; Health license obtained in California. Series 6 in progress.</p></div>
+      <div class="tl-item reveal"><div class="tl-year">2025</div><h4>Joined New York Life</h4><p>Signed on as an Agent with the country's largest mutual life insurer. Began building a practice rooted in the South Bay and in honest conversation.</p></div>
+      <div class="tl-item reveal"><div class="tl-year">Today</div><h4>Building the practice</h4><p>Serving families and business owners across Palos Verdes, Torrance, Redondo, Manhattan and Hermosa Beach. Council qualification track. Active community involvement.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="values">
+  <div class="section-head reveal">
+    <div class="eyebrow">What I stand on</div>
+    <h2>Four non-negotiables.</h2>
+    <p>These aren't slogans. They're the filter every recommendation I make has to pass through.</p>
+  </div>
+  <div class="val-grid">
+    <div class="val reveal"><div class="val-letter">H</div><h4>Honesty</h4><p>I tell you what's right for your family, even when it costs me. The right product is the right product whether the commission is big or small.</p></div>
+    <div class="val reveal"><div class="val-letter">S</div><h4>Service</h4><p>You're not a one-time transaction. I'm your advisor for as long as you'll have me &mdash; through births, sales, retirements, and everything between.</p></div>
+    <div class="val reveal"><div class="val-letter">F</div><h4>Family</h4><p>Every plan I build asks one question first: what protects the people you love? Everything else flows from that answer.</p></div>
+    <div class="val reveal"><div class="val-letter">F</div><h4>Faith</h4><p>I believe stewardship is a calling. I take the trust you place in me with the seriousness that calling deserves.</p></div>
+  </div>
+</section>
+
+<section class="credentials">
+  <div class="cred-inner">
+    <div class="reveal">
+      <div class="eyebrow-gold" style="color:var(--navy);">Affiliation &amp; credentials</div>
+      <h2>Backed by one of the strongest names in American finance.</h2>
+      <p>When you work with me, you're working with New York Life &mdash; a 180-year-old mutual insurance company with the highest financial strength ratings issued by all four major rating agencies, and a track record of paying policyholder dividends every year since 1854.</p>
+      <ul class="cred-list">
+        <li>Agent, New York Life Insurance Company</li>
+        <li>SIE (Securities Industry Essentials) certified</li>
+        <li>California Life, Accident &amp; Health licensed</li>
+        <li>Series 6 in progress</li>
+        <li>Continuing education aligned with NYL Council standards</li>
+      </ul>
+    </div>
+    <div class="nyl-badge reveal">
+      <div class="big">180</div>
+      <h3>Years strong</h3>
+      <p>Mutual ownership. AAA-rated by all four major agencies. $34B+ in dividends paid to policyholders. The promise behind every policy I write.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>Let's talk about what you're protecting.</h2>
+  <p>A 30-minute conversation. No pitch. You bring your questions; I'll bring honest answers.</p>
+  <a href="/contact/" class="btn btn-gold">Book My Consultation &rarr;</a>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <div class="foot-brand">Theodora<span>.</span>Financial</div>
+      <p style="font-size:14px;line-height:1.7;max-width:340px;">London Theodora is an Agent with New York Life Insurance Company. Licensed in California. Serving the South Bay.</p>
+    </div>
+    <div><h4>Navigate</h4><ul><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/services/">Services</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="/services/">Life Insurance</a></li><li><a href="/services/">Retirement</a></li><li><a href="/services/">Wealth Management</a></li><li><a href="/services/">Business</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li>(310) 612-4002</li><li>london@theodorafinancial.com</li><li>Palos Verdes, CA</li></ul></div>
+  </div>
+  <div class="foot-bottom">
+    <span>&copy; 2026 Theodora Financial.</span><span>CA Insurance Lic. # &middot; New York Life Insurance Company</span>
+  </div>
+</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Consultation | London Theodora | Palos Verdes Financial Advisor</title>
+<meta name="description" content="Schedule a 30-minute consultation with London Theodora, New York Life financial advisor serving Palos Verdes, Torrance, Redondo Beach, and the South Bay.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#002855;--navy-deep:#001a3a;--gold:#C8A951;--gold-light:#e0c97a;--cream:#f7f3ec;--ink:#0a0f1d;--mute:#8a93a6;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:#fff;line-height:1.6;}
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.2;}
+a{color:inherit;text-decoration:none;}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 48px;display:flex;justify-content:space-between;align-items:center;background:rgba(0,26,58,0.97);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,169,81,0.18);}
+.brand{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#fff;}
+.brand span{color:var(--gold);}
+.nav-links{display:flex;gap:36px;align-items:center;}
+.nav-links a{color:#dfe5ef;font-size:14px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;}
+.nav-links a:hover,.nav-links a.active{color:var(--gold);}
+.nav-cta{background:var(--gold);color:var(--navy-deep)!important;padding:11px 22px;border-radius:2px;font-weight:600;text-transform:none!important;}
+
+.page-hero{background:linear-gradient(135deg,#001a3a 0%,#002855 100%);padding:160px 48px 80px;color:#fff;text-align:center;position:relative;overflow:hidden;}
+.page-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at top,rgba(200,169,81,0.13),transparent 60%);}
+.page-hero-inner{position:relative;z-index:2;max-width:760px;margin:0 auto;}
+.eyebrow-gold{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:22px;}
+.page-hero h1{font-size:clamp(40px,5.4vw,64px);margin-bottom:22px;color:#fff;}
+.page-hero h1 em{font-style:italic;color:var(--gold);font-weight:400;}
+.page-hero p{font-size:18px;color:#cfd5e2;line-height:1.65;}
+
+section.main{padding:90px 48px;background:var(--cream);}
+.main-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:start;}
+.form-wrap{background:#fff;padding:50px;border-radius:6px;box-shadow:0 30px 60px rgba(0,26,58,0.08);border:1px solid #eee;}
+.form-wrap h2{font-size:32px;color:var(--navy);margin-bottom:10px;}
+.form-wrap p.intro{color:#566075;margin-bottom:30px;font-size:15px;}
+.field{margin-bottom:18px;}
+.field label{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);font-weight:600;margin-bottom:8px;}
+.field input,.field select,.field textarea{width:100%;padding:14px 16px;border:1px solid #d6cfbf;border-radius:3px;font-family:'Inter',sans-serif;font-size:15px;background:#fbf9f4;color:var(--ink);transition:all .2s;}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);background:#fff;box-shadow:0 0 0 3px rgba(200,169,81,0.15);}
+.field textarea{resize:vertical;min-height:110px;}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.consent{font-size:13px;color:var(--mute);margin:14px 0 18px;line-height:1.5;}
+.submit-btn{width:100%;background:var(--gold);color:var(--navy-deep);padding:17px;font-size:15px;font-weight:700;border:none;border-radius:3px;cursor:pointer;letter-spacing:.04em;transition:all .25s;text-transform:uppercase;}
+.submit-btn:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 12px 30px rgba(200,169,81,0.3);}
+
+.side{display:flex;flex-direction:column;gap:24px;}
+.side-card{background:#fff;padding:32px;border-radius:6px;border:1px solid #eee;box-shadow:0 10px 30px rgba(0,26,58,0.04);}
+.side-card.dark{background:var(--navy);color:#fff;border:none;}
+.side-card h3{font-size:22px;color:var(--navy);margin-bottom:16px;}
+.side-card.dark h3{color:#fff;}
+.side-card p,.side-card li{color:#3d4658;font-size:15px;line-height:1.65;}
+.side-card.dark p,.side-card.dark li{color:#cfd5e2;}
+.contact-line{display:flex;gap:12px;align-items:center;margin-bottom:12px;}
+.contact-icon{width:38px;height:38px;border-radius:50%;background:var(--cream);color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;}
+.side-card.dark .contact-icon{background:rgba(200,169,81,0.18);color:var(--gold);}
+.contact-line strong{display:block;font-weight:600;color:var(--navy);}
+.side-card.dark .contact-line strong{color:#fff;}
+.contact-line span{font-size:13px;color:var(--mute);}
+.side-card.dark .contact-line span{color:#9ba6bd;}
+
+.steps{background:#fff;}
+.steps-inner{max-width:1180px;margin:0 auto;}
+.section-head{text-align:center;margin-bottom:50px;}
+.section-head .eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--navy);font-weight:600;margin-bottom:14px;}
+.section-head h2{font-size:42px;color:var(--navy);margin-bottom:14px;}
+.section-head p{color:#566075;font-size:17px;max-width:600px;margin:0 auto;}
+.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;}
+.step{padding:38px 30px;background:var(--cream);border-radius:6px;text-align:center;position:relative;border:1px solid #ebe7dd;}
+.step-num{font-family:'Playfair Display',serif;font-size:60px;color:var(--gold);line-height:1;margin-bottom:18px;font-weight:700;}
+.step h4{font-size:22px;color:var(--navy);margin-bottom:10px;}
+.step p{color:#465065;font-size:15px;line-height:1.7;}
+
+.cal{background:var(--navy-deep);padding:80px 48px;color:#fff;text-align:center;}
+.cal-inner{max-width:840px;margin:0 auto;}
+.cal h2{color:#fff;font-size:38px;margin-bottom:16px;}
+.cal p{color:#cfd5e2;margin-bottom:32px;font-size:17px;}
+.cal-placeholder{background:rgba(255,255,255,0.04);border:2px dashed rgba(200,169,81,0.3);padding:60px 30px;border-radius:6px;}
+.cal-placeholder .big{font-family:'Playfair Display',serif;font-size:54px;color:var(--gold);margin-bottom:10px;}
+.cal-placeholder p{color:#9ba6bd;margin-bottom:0;font-size:14px;}
+
+footer{background:#000814;color:#9ba6bd;padding:60px 48px 30px;}
+.foot-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.06);}
+.foot-inner h4{color:#fff;font-family:'Inter',sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px;}
+.foot-inner ul{list-style:none;}
+.foot-inner ul li{padding:6px 0;font-size:14px;}
+.foot-brand{font-family:'Playfair Display',serif;color:#fff;font-size:22px;margin-bottom:14px;}
+.foot-brand span{color:var(--gold);}
+.foot-bottom{max-width:1240px;margin:0 auto;padding-top:24px;display:flex;justify-content:space-between;font-size:12px;color:#6a738a;flex-wrap:wrap;gap:14px;}
+
+@media (max-width:980px){
+.nav{padding:14px 22px;}.nav-links a:not(.nav-cta){display:none;}
+.page-hero{padding:130px 22px 60px;}
+section.main,.steps{padding:50px 22px;}
+.main-grid{grid-template-columns:1fr;gap:30px;}
+.form-wrap{padding:30px 24px;}
+.row2{grid-template-columns:1fr;}
+.step-grid{grid-template-columns:1fr;}
+.cal{padding:60px 22px;}.cal h2{font-size:28px;}
+.foot-inner{grid-template-columns:1fr 1fr;gap:30px;}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">Theodora<span>.</span>Financial</a>
+  <div class="nav-links">
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/services/">Services</a>
+    <a href="/contact/" class="active">Contact</a>
+    <a href="/contact/" class="nav-cta">Book Consultation</a>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <div class="eyebrow-gold">Book a Consultation</div>
+    <h1>30 minutes. <em>No pitch.</em></h1>
+    <p>Tell me a little about your situation. I'll reach out within one business day to schedule a phone or in-person meeting at a time that works for you.</p>
+  </div>
+</header>
+
+<section class="main">
+  <div class="main-grid">
+    <div class="form-wrap">
+      <h2>Let's start the conversation.</h2>
+      <p class="intro">Every field marked with an asterisk is required. Everything you share is confidential.</p>
+      <form action="/thank-you/" method="POST" id="leadForm">
+        <div class="row2">
+          <div class="field"><label>First Name *</label><input type="text" name="first_name" required></div>
+          <div class="field"><label>Last Name *</label><input type="text" name="last_name" required></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label>Email *</label><input type="email" name="email" required></div>
+          <div class="field"><label>Phone *</label><input type="tel" name="phone" required></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label>Zip Code</label><input type="text" name="zip" placeholder="e.g. 90274"></div>
+          <div class="field"><label>I'm Interested In</label>
+            <select name="interest">
+              <option value="">Choose one (or skip)</option>
+              <option>Life Insurance</option>
+              <option>Retirement Planning</option>
+              <option>Wealth Management</option>
+              <option>Business Solutions</option>
+              <option>Education Funding</option>
+              <option>Estate Planning</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label>What's on your mind? (optional)</label><textarea name="message" placeholder="A sentence or two about what prompted you to reach out."></textarea></div>
+        <p class="consent">By submitting this form you consent to be contacted by London Theodora regarding financial services. We never sell your information. You can opt out at any time.</p>
+        <button type="submit" class="submit-btn">Request My Consultation &rarr;</button>
+      </form>
+    </div>
+
+    <div class="side">
+      <div class="side-card dark">
+        <h3 style="color:var(--gold);">Reach me directly</h3>
+        <div class="contact-line"><div class="contact-icon">P</div><div><strong>(310) 612-4002</strong><span>Direct line, Mon-Fri 8am-7pm PT</span></div></div>
+        <div class="contact-line"><div class="contact-icon">@</div><div><strong>london@theodorafinancial.com</strong><span>Replies within one business day</span></div></div>
+        <div class="contact-line"><div class="contact-icon">L</div><div><strong>Palos Verdes, CA</strong><span>In-person across the South Bay</span></div></div>
+      </div>
+      <div class="side-card">
+        <h3>Prefer to call?</h3>
+        <p>Sometimes a five-minute conversation is faster than a form. I answer my own phone &mdash; if you reach voicemail, I'll call back the same day.</p>
+      </div>
+      <div class="side-card">
+        <h3>Privacy &amp; confidentiality</h3>
+        <p>Anything you share with me is held in strict confidence. We never sell or share your information. If you decide not to move forward after our first conversation, your information is deleted on request.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="steps-inner">
+    <div class="section-head">
+      <div class="eyebrow">What to expect</div>
+      <h2>Three steps. No surprises.</h2>
+      <p>Here's exactly how this works from the moment you submit the form to the moment you have a plan you can act on.</p>
+    </div>
+    <div class="step-grid">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>Discovery call</h4>
+        <p>A 30-minute phone or video conversation. I ask questions about your situation, your goals, and what's worrying you. You learn whether I'm the right advisor for you. No products discussed.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>Strategy meeting</h4>
+        <p>If we decide to move forward, we schedule a deeper 60-90 minute meeting (in-person or virtual). We walk through your numbers, your obligations, and the strategy options on the table.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>Plan &amp; implementation</h4>
+        <p>I bring back a written plan tailored to your situation. We discuss it, refine it, and implement only the pieces you're ready for. The plan evolves with your life from there.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cal">
+  <div class="cal-inner">
+    <h2>Prefer to grab a slot directly?</h2>
+    <p>Pick a time that works. Calendar booking coming online &mdash; in the meantime, the form above or a direct call gets you scheduled the same day.</p>
+    <div class="cal-placeholder">
+      <div class="big">Calendar embed</div>
+      <p>(Calendly / Microsoft Bookings integration goes here at launch)</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <div class="foot-brand">Theodora<span>.</span>Financial</div>
+      <p style="font-size:14px;line-height:1.7;max-width:340px;">London Theodora is an Agent with New York Life Insurance Company. Licensed in California. Serving the South Bay.</p>
+    </div>
+    <div><h4>Navigate</h4><ul><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/services/">Services</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="/services/">Life Insurance</a></li><li><a href="/services/">Retirement</a></li><li><a href="/services/">Wealth Management</a></li><li><a href="/services/">Business</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li>(310) 612-4002</li><li>london@theodorafinancial.com</li><li>Palos Verdes, CA</li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>&copy; 2026 Theodora Financial.</span><span>CA Insurance Lic. # &middot; New York Life Insurance Company</span></div>
+</footer>
+</body>
+</html>

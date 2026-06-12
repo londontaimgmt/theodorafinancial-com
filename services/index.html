@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | Life Insurance, Retirement & Wealth Planning | London Theodora</title>
+<meta name="description" content="Full-service financial planning in the South Bay: life insurance, retirement, wealth management, business solutions, education funding, and estate planning. New York Life.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#002855;--navy-deep:#001a3a;--gold:#C8A951;--gold-light:#e0c97a;--cream:#f7f3ec;--ink:#0a0f1d;--mute:#8a93a6;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:#fff;line-height:1.6;}
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.2;}
+a{color:inherit;text-decoration:none;}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 48px;display:flex;justify-content:space-between;align-items:center;background:rgba(0,26,58,0.97);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,169,81,0.18);}
+.brand{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#fff;}
+.brand span{color:var(--gold);}
+.nav-links{display:flex;gap:36px;align-items:center;}
+.nav-links a{color:#dfe5ef;font-size:14px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;}
+.nav-links a:hover,.nav-links a.active{color:var(--gold);}
+.nav-cta{background:var(--gold);color:var(--navy-deep)!important;padding:11px 22px;border-radius:2px;font-weight:600;text-transform:none!important;}
+
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 32px;font-size:15px;font-weight:600;border-radius:2px;transition:all .25s;border:none;cursor:pointer;}
+.btn-gold{background:var(--gold);color:var(--navy-deep);}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px);}
+
+.page-hero{background:linear-gradient(135deg,#001a3a 0%,#002855 100%);padding:170px 48px 90px;color:#fff;text-align:center;position:relative;overflow:hidden;}
+.page-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at top,rgba(200,169,81,0.13),transparent 60%);}
+.page-hero-inner{position:relative;z-index:2;max-width:840px;margin:0 auto;}
+.eyebrow-gold{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:22px;}
+.page-hero h1{font-size:clamp(42px,5.6vw,72px);margin-bottom:24px;color:#fff;}
+.page-hero h1 em{font-style:italic;color:var(--gold);font-weight:400;}
+.page-hero p{font-size:19px;color:#cfd5e2;max-width:680px;margin:0 auto;line-height:1.65;}
+
+section{padding:90px 48px;}
+.svc-row{max-width:1180px;margin:0 auto 90px;display:grid;grid-template-columns:1fr 1.5fr;gap:64px;align-items:start;}
+.svc-row:nth-child(even){grid-template-columns:1.5fr 1fr;}
+.svc-row:nth-child(even) .svc-side{order:2;}
+.svc-side{position:sticky;top:120px;}
+.svc-num{font-family:'Playfair Display',serif;font-size:140px;color:var(--gold);line-height:.9;font-weight:300;opacity:.4;}
+.svc-icon-big{display:inline-block;background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);color:var(--gold);width:90px;height:90px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:42px;margin-bottom:24px;border:1px solid rgba(200,169,81,0.3);}
+.svc-side h3{font-size:30px;color:var(--navy);margin-bottom:14px;}
+.svc-side p{color:#566075;font-size:16px;}
+.svc-body h2{font-size:38px;color:var(--navy);margin-bottom:18px;}
+.svc-body h4{font-size:18px;color:var(--navy);margin:24px 0 10px;}
+.svc-body p{color:#3d4658;font-size:16px;margin-bottom:14px;line-height:1.75;}
+.svc-body ul{margin:8px 0 18px 22px;color:#3d4658;}
+.svc-body ul li{margin-bottom:8px;}
+.who-for{background:var(--cream);padding:24px;border-left:3px solid var(--gold);border-radius:3px;margin-top:24px;}
+.who-for strong{color:var(--navy);display:block;margin-bottom:8px;font-family:'Playfair Display',serif;font-size:18px;}
+.who-for p{margin:0;font-size:15px;color:#465065;}
+
+.svc-divider{max-width:1180px;margin:0 auto;height:1px;background:linear-gradient(to right,transparent,#e6e2d8,transparent);}
+
+.cta-band{background:var(--navy-deep);padding:90px 48px;text-align:center;color:#fff;}
+.cta-band h2{font-size:42px;margin-bottom:20px;color:#fff;}
+.cta-band p{color:#cfd5e2;font-size:18px;margin-bottom:32px;max-width:600px;margin:0 auto 32px;}
+
+footer{background:#000814;color:#9ba6bd;padding:60px 48px 30px;}
+.foot-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.06);}
+.foot-inner h4{color:#fff;font-family:'Inter',sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px;}
+.foot-inner ul{list-style:none;}
+.foot-inner ul li{padding:6px 0;font-size:14px;}
+.foot-brand{font-family:'Playfair Display',serif;color:#fff;font-size:22px;margin-bottom:14px;}
+.foot-brand span{color:var(--gold);}
+.foot-bottom{max-width:1240px;margin:0 auto;padding-top:24px;display:flex;justify-content:space-between;font-size:12px;color:#6a738a;flex-wrap:wrap;gap:14px;}
+.reveal{opacity:0;transform:translateY(28px);transition:all .9s cubic-bezier(.16,.84,.36,1);}
+.reveal.in{opacity:1;transform:translateY(0);}
+
+@media (max-width:980px){
+.nav{padding:14px 22px;}.nav-links a:not(.nav-cta){display:none;}
+.page-hero{padding:130px 22px 60px;}
+section{padding:50px 22px;}
+.svc-row,.svc-row:nth-child(even){grid-template-columns:1fr;gap:30px;}
+.svc-row:nth-child(even) .svc-side{order:0;}
+.svc-side{position:relative;top:0;}
+.foot-inner{grid-template-columns:1fr 1fr;gap:30px;}
+.cta-band{padding:60px 22px;}.cta-band h2{font-size:30px;}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">Theodora<span>.</span>Financial</a>
+  <div class="nav-links">
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/services/" class="active">Services</a>
+    <a href="/contact/">Contact</a>
+    <a href="/contact/" class="nav-cta">Book Consultation</a>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <div class="eyebrow-gold">Services</div>
+    <h1>Six lanes of work. <em>One philosophy.</em></h1>
+    <p>Whether you're protecting income, building wealth, or transferring it to the next generation &mdash; here's exactly what we can work on together, who each strategy is for, and how it actually works.</p>
+  </div>
+</header>
+
+<section>
+
+  <div class="svc-row" id="life">
+    <div class="svc-side reveal">
+      <div class="svc-icon-big">L</div>
+      <h3>Life Insurance</h3>
+      <p>The foundation. Income replacement, debt protection, legacy building.</p>
+    </div>
+    <div class="svc-body reveal">
+      <h2>The right policy is the one that's still in force when your family needs it.</h2>
+      <p>Life insurance is the most misunderstood financial product in America. Most families have too little of the wrong kind. We fix that by starting with one question: <em>if you didn't come home tomorrow, what would have to happen for your family to be okay?</em> Everything else flows from the answer.</p>
+
+      <h4>Term Life</h4>
+      <p>Pure protection, lowest cost. Right for income replacement during your working years &mdash; covering a mortgage, raising kids, funding college, retiring debt. We typically structure 20-30 year level term to match your highest-obligation years.</p>
+
+      <h4>Whole Life</h4>
+      <p>Permanent coverage with guaranteed cash value growth and the potential for dividends (New York Life has paid them every year since 1854). Right for legacy planning, tax-advantaged accumulation, and families who want certainty their coverage will be there at age 95 just as it is at 35.</p>
+
+      <h4>Universal Life</h4>
+      <p>Flexible premiums, flexible death benefit, cash value accumulation. Right for business owners with variable income, families with complex estate situations, and people who want optionality in how they fund their plan over time.</p>
+
+      <div class="who-for"><strong>Who this is for:</strong><p>Anyone with people who depend on their income, anyone with debts that wouldn't disappear if they did, and anyone who wants to leave something behind beyond a memory.</p></div>
+    </div>
+  </div>
+
+  <div class="svc-divider"></div>
+
+  <div class="svc-row" id="retirement">
+    <div class="svc-side reveal">
+      <div class="svc-icon-big">R</div>
+      <h3>Retirement Planning</h3>
+      <p>Income for the years you choose to stop working.</p>
+    </div>
+    <div class="svc-body reveal">
+      <h2>Retirement isn't an age. It's a number with your name on it.</h2>
+      <p>Most people guess at retirement readiness. We build the math. How much income will you actually need? How does it adjust for inflation? What happens if markets drop the year you retire? What happens if you live to 95? These are the questions we work through together.</p>
+
+      <h4>Annuities</h4>
+      <p>Used correctly, fixed and indexed annuities give you something Wall Street can't: a guaranteed paycheck for life. We use them as the bedrock layer of a retirement income plan &mdash; the floor that lets the rest of your portfolio breathe.</p>
+
+      <h4>IRAs &amp; Roth conversions</h4>
+      <p>Traditional, Roth, SEP &mdash; we make sure your contributions are coordinated, your conversions are tax-efficient, and you're not leaving employer match dollars on the table.</p>
+
+      <h4>Income strategy</h4>
+      <p>The hardest financial question most retirees face isn't "how much do I have?" &mdash; it's "how do I turn what I have into a paycheck that lasts?" We build a sequence-of-returns-aware withdrawal strategy that protects you from the years that statistically wreck retirements.</p>
+
+      <div class="who-for"><strong>Who this is for:</strong><p>People 45 and up who want to know &mdash; with real numbers &mdash; whether they're on track. Or people in their 30s who want to make sure they never have to ask that question late.</p></div>
+    </div>
+  </div>
+
+  <div class="svc-divider"></div>
+
+  <div class="svc-row" id="wealth">
+    <div class="svc-side reveal">
+      <div class="svc-icon-big">W</div>
+      <h3>Wealth Management</h3>
+      <p>Investment strategy aligned with your goals, taxes, and timeline.</p>
+    </div>
+    <div class="svc-body reveal">
+      <h2>Your portfolio should serve your life. Not the other way around.</h2>
+      <p>We coordinate investment strategy with the rest of your financial plan &mdash; your insurance, your tax situation, your estate documents, your business. No siloed advice. Every decision considers how it interacts with everything else.</p>
+
+      <h4>Risk-aligned allocation</h4>
+      <p>An honest risk tolerance assessment, then portfolio construction that respects both your stomach and your timeline. The best portfolio is the one you'll stay invested in when markets get ugly.</p>
+
+      <h4>Tax-aware strategy</h4>
+      <p>Asset location (which accounts hold which assets), tax-loss harvesting, qualified vs. non-qualified coordination. Done right, this adds meaningful annual return without taking on more risk.</p>
+
+      <h4>Coordinated professional team</h4>
+      <p>I work directly with your CPA and estate attorney. We make decisions as a team. You stop being the messenger between three professionals who never talk to each other.</p>
+
+      <div class="who-for"><strong>Who this is for:</strong><p>Families with investable assets they want managed with intention &mdash; not just thrown in a target-date fund and forgotten.</p></div>
+    </div>
+  </div>
+
+  <div class="svc-divider"></div>
+
+  <div class="svc-row" id="business">
+    <div class="svc-side reveal">
+      <div class="svc-icon-big">B</div>
+      <h3>Business Solutions</h3>
+      <p>Protection and benefits for owner-operated businesses.</p>
+    </div>
+    <div class="svc-body reveal">
+      <h2>Your business is your largest asset and your biggest liability. Both need a plan.</h2>
+      <p>Most South Bay business owners run their personal finances and their business finances in parallel without ever integrating them. That's where mistakes happen &mdash; and where opportunity gets left on the table.</p>
+
+      <h4>Buy-sell funding</h4>
+      <p>A buy-sell agreement without funding is a legal document with no teeth. We structure life insurance and disability buy-out coverage so that when one partner exits, the other can actually execute on the buyout without crippling the business.</p>
+
+      <h4>Key person coverage</h4>
+      <p>If losing one person would materially damage your company, your company is uninsured. We fix that with key person life and disability policies that keep the business solvent through transition.</p>
+
+      <h4>Executive benefits &amp; retirement plans</h4>
+      <p>SEP-IRAs, SIMPLE-IRAs, 401(k)s, and non-qualified deferred compensation for the owners and key employees you want to retain. Designed around the realities of your business, not a one-size template.</p>
+
+      <div class="who-for"><strong>Who this is for:</strong><p>Owners of professional practices, family-run businesses, and partnerships across the South Bay who want their business to survive a worst-case event.</p></div>
+    </div>
+  </div>
+
+  <div class="svc-divider"></div>
+
+  <div class="svc-row" id="education">
+    <div class="svc-side reveal">
+      <div class="svc-icon-big">E</div>
+      <h3>Education Funding</h3>
+      <p>Pay for college without sacrificing your retirement.</p>
+    </div>
+    <div class="svc-body reveal">
+      <h2>Your kids' tuition shouldn't come at the cost of your future.</h2>
+      <p>The two biggest financial mistakes parents make: (1) starting too late, and (2) raiding their own retirement to pay for school. We help families avoid both.</p>
+
+      <h4>529 plans</h4>
+      <p>The most tax-efficient education savings vehicle. We help you choose the right state plan, fund it on a sustainable schedule, and coordinate it with grandparent contributions and tax strategy.</p>
+
+      <h4>Custodial accounts (UTMA/UGMA)</h4>
+      <p>Useful when you want flexibility beyond just tuition. We help you understand the tradeoffs &mdash; including the financial aid impact and the moment your child takes legal control.</p>
+
+      <h4>Cash value life insurance as a funding vehicle</h4>
+      <p>For some families, a properly structured whole life policy is a powerful flex tool: tax-advantaged growth, accessible cash value, and a death benefit that supports your kids regardless of what happens to you. Not right for everyone &mdash; but worth understanding.</p>
+
+      <div class="who-for"><strong>Who this is for:</strong><p>Parents of kids 0-15 who want a real plan, not a hope. Grandparents who want to contribute meaningfully without creating tax or aid problems.</p></div>
+    </div>
+  </div>
+
+  <div class="svc-divider"></div>
+
+  <div class="svc-row" id="estate">
+    <div class="svc-side reveal">
+      <div class="svc-icon-big">S</div>
+      <h3>Estate Planning</h3>
+      <p>Coordinate the funding side of your legacy.</p>
+    </div>
+    <div class="svc-body reveal">
+      <h2>An estate plan without funding is a wish list.</h2>
+      <p>I'm not your estate attorney &mdash; I don't draft trust documents. What I do is coordinate with the attorney you choose to make sure the strategy they design actually has the resources behind it to do what it's supposed to do.</p>
+
+      <h4>Funding the trust</h4>
+      <p>The most common estate-planning failure: a properly drafted trust with nothing in it. We make sure your policies, beneficiary designations, and account titling actually match your plan.</p>
+
+      <h4>Equalizing inheritances</h4>
+      <p>When the family business goes to one child and the others get cash &mdash; how do you make that fair without forcing a sale? Often the answer is a permanent life policy structured specifically for that equalization.</p>
+
+      <h4>Estate tax liquidity</h4>
+      <p>For families approaching federal estate tax thresholds, life insurance held in an ILIT is one of the most efficient ways to ensure your heirs aren't forced to sell assets to pay the IRS.</p>
+
+      <div class="who-for"><strong>Who this is for:</strong><p>Families with appreciable assets, blended-family considerations, business ownership, or any situation where "fair" and "equal" aren't the same thing.</p></div>
+    </div>
+  </div>
+
+</section>
+
+<section class="cta-band">
+  <h2>Not sure which one applies to you?</h2>
+  <p>That's exactly what the first meeting is for. We figure it out together &mdash; no obligation, no pitch deck.</p>
+  <a href="/contact/" class="btn btn-gold">Book My Consultation &rarr;</a>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <div class="foot-brand">Theodora<span>.</span>Financial</div>
+      <p style="font-size:14px;line-height:1.7;max-width:340px;">London Theodora is an Agent with New York Life Insurance Company. Licensed in California. Serving the South Bay.</p>
+    </div>
+    <div><h4>Navigate</h4><ul><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/services/">Services</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="#life">Life Insurance</a></li><li><a href="#retirement">Retirement</a></li><li><a href="#wealth">Wealth Management</a></li><li><a href="#business">Business</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li>(310) 612-4002</li><li>london@theodorafinancial.com</li><li>Palos Verdes, CA</li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>&copy; 2026 Theodora Financial.</span><span>CA Insurance Lic. # &middot; New York Life Insurance Company</span></div>
+</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

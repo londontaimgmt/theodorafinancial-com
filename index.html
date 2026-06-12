@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>London Theodora | Financial Advisor Palos Verdes & South Bay | New York Life</title>
+<meta name="description" content="London Theodora is a New York Life financial advisor serving Palos Verdes, Torrance, Redondo Beach, Manhattan Beach and the South Bay. Life insurance, retirement planning, wealth management.">
+<meta name="keywords" content="financial advisor Palos Verdes, life insurance Palos Verdes, life insurance South Bay, New York Life agent Torrance, financial advisor 90274, wealth management Palos Verdes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#002855;--navy-deep:#001a3a;--gold:#C8A951;--gold-light:#e0c97a;--cream:#f7f3ec;--ink:#0a0f1d;--mute:#8a93a6;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;}
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.2;letter-spacing:-0.01em;}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 48px;display:flex;justify-content:space-between;align-items:center;background:rgba(0,26,58,0.85);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,169,81,0.18);transition:all .3s;}
+.nav.scrolled{padding:12px 48px;background:rgba(0,26,58,0.97);}
+.brand{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#fff;letter-spacing:.02em;}
+.brand span{color:var(--gold);}
+.nav-links{display:flex;gap:36px;align-items:center;}
+.nav-links a{color:#dfe5ef;font-size:14px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;transition:color .2s;}
+.nav-links a:hover{color:var(--gold);}
+.nav-cta{background:var(--gold);color:var(--navy-deep)!important;padding:11px 22px;border-radius:2px;font-weight:600;text-transform:none!important;letter-spacing:0!important;}
+.nav-cta:hover{background:var(--gold-light);color:var(--navy-deep)!important;}
+.burger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer;}
+
+.hero{min-height:100vh;background:linear-gradient(135deg,#001a3a 0%,#002855 50%,#003066 100%);position:relative;display:flex;align-items:center;padding:140px 48px 80px;overflow:hidden;}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 70% 30%,rgba(200,169,81,0.12) 0%,transparent 60%);}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.02) 1px,transparent 1px);background-size:64px 64px;}
+.hero-inner{max-width:1240px;margin:0 auto;position:relative;z-index:2;display:grid;grid-template-columns:1.3fr 1fr;gap:80px;align-items:center;}
+.kicker{display:inline-block;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:24px;padding:7px 14px;border:1px solid rgba(200,169,81,0.4);border-radius:2px;}
+.hero h1{font-size:clamp(40px,5.4vw,72px);color:#fff;margin-bottom:28px;font-weight:700;}
+.hero h1 em{font-style:italic;color:var(--gold);font-weight:400;}
+.hero-sub{color:#cfd5e2;font-size:19px;max-width:560px;margin-bottom:42px;line-height:1.65;}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 32px;font-size:15px;font-weight:600;border-radius:2px;transition:all .25s;letter-spacing:.02em;cursor:pointer;border:none;}
+.btn-gold{background:var(--gold);color:var(--navy-deep);}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 12px 30px rgba(200,169,81,0.25);}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.35);}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);}
+.hero-card{background:rgba(0,40,85,0.55);border:1px solid rgba(200,169,81,0.22);backdrop-filter:blur(12px);padding:36px;border-radius:4px;color:#fff;}
+.hero-card h3{font-size:24px;margin-bottom:18px;color:var(--gold);}
+.hero-card ul{list-style:none;}
+.hero-card li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,0.08);font-size:15px;display:flex;align-items:center;gap:12px;}
+.hero-card li:last-child{border-bottom:none;}
+.hero-card li::before{content:"";width:6px;height:6px;background:var(--gold);border-radius:50%;flex-shrink:0;}
+
+.stats{background:var(--navy-deep);padding:54px 48px;color:#fff;border-top:1px solid rgba(200,169,81,0.15);}
+.stats-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:48px;text-align:center;}
+.stat-num{font-family:'Playfair Display',serif;font-size:46px;color:var(--gold);font-weight:700;line-height:1;margin-bottom:8px;}
+.stat-label{font-size:13px;color:#b3bccd;letter-spacing:.14em;text-transform:uppercase;}
+
+section{padding:110px 48px;}
+.section-head{max-width:760px;margin:0 auto 70px;text-align:center;}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--navy);font-weight:600;margin-bottom:18px;}
+.section-head h2{font-size:clamp(34px,4vw,52px);color:var(--navy);margin-bottom:20px;}
+.section-head p{font-size:18px;color:#465065;line-height:1.7;}
+
+.why{background:var(--cream);}
+.why-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.why-photo{aspect-ratio:4/5;background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);border-radius:4px;position:relative;display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Playfair Display',serif;font-size:120px;font-weight:300;box-shadow:0 30px 70px rgba(0,26,58,0.18);}
+.why-photo::after{content:"";position:absolute;inset:14px;border:1px solid rgba(200,169,81,0.3);border-radius:4px;pointer-events:none;}
+.why h2{font-size:42px;color:var(--navy);margin-bottom:24px;}
+.why p{font-size:17px;color:#3d4658;margin-bottom:18px;line-height:1.75;}
+.signature{font-family:'Playfair Display',serif;font-style:italic;font-size:24px;color:var(--navy);margin-top:30px;}
+.signature span{display:block;font-size:13px;font-family:'Inter',sans-serif;font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-top:4px;}
+
+.services-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.svc{background:#fff;padding:42px 34px;border:1px solid #ebe7dd;border-radius:4px;transition:all .35s;cursor:pointer;position:relative;overflow:hidden;}
+.svc::before{content:"";position:absolute;top:0;left:0;width:100%;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s;}
+.svc:hover{border-color:var(--gold);transform:translateY(-6px);box-shadow:0 22px 50px rgba(0,26,58,0.1);}
+.svc:hover::before{transform:scaleX(1);}
+.svc-icon{width:54px;height:54px;background:var(--cream);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--navy);font-family:'Playfair Display',serif;font-size:24px;margin-bottom:24px;border:1px solid #e6dfc8;}
+.svc h3{font-size:22px;color:var(--navy);margin-bottom:12px;}
+.svc p{color:#566075;font-size:15px;line-height:1.65;margin-bottom:18px;}
+.svc-link{color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;}
+
+.testimonials{background:var(--navy);color:#fff;}
+.testimonials .eyebrow{color:var(--gold);}
+.testimonials .section-head h2{color:#fff;}
+.testimonials .section-head p{color:#b3bccd;}
+.testi-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.testi{background:rgba(255,255,255,0.04);border:1px solid rgba(200,169,81,0.18);padding:36px 32px;border-radius:4px;}
+.quote{font-family:'Playfair Display',serif;font-size:54px;color:var(--gold);line-height:.6;margin-bottom:6px;}
+.testi p{color:#dfe5ef;font-size:16px;line-height:1.7;margin-bottom:24px;font-style:italic;}
+.testi-author{display:flex;align-items:center;gap:14px;}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy-deep);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;}
+.testi-name{font-weight:600;font-size:15px;}
+.testi-loc{font-size:13px;color:#9ba6bd;}
+
+.areas{background:var(--cream);}
+.areas-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.areas h2{font-size:42px;color:var(--navy);margin-bottom:22px;}
+.areas p{color:#3d4658;font-size:17px;line-height:1.7;margin-bottom:28px;}
+.zip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+.zip{background:#fff;padding:18px 22px;border:1px solid #e8e2d2;border-radius:3px;}
+.zip-city{font-weight:600;color:var(--navy);font-size:16px;}
+.zip-code{font-size:13px;color:var(--mute);margin-top:2px;}
+.map-vis{aspect-ratio:1;background:linear-gradient(135deg,var(--navy) 0%,#003a7a 100%);border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.map-vis::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 30% 40%,var(--gold) 2px,transparent 3px),radial-gradient(circle at 55% 35%,var(--gold) 2px,transparent 3px),radial-gradient(circle at 45% 60%,var(--gold) 2px,transparent 3px),radial-gradient(circle at 65% 55%,var(--gold) 2px,transparent 3px),radial-gradient(circle at 40% 75%,var(--gold) 2px,transparent 3px);}
+.map-label{position:relative;z-index:2;color:#fff;text-align:center;}
+.map-label .big{font-family:'Playfair Display',serif;font-size:60px;color:var(--gold);line-height:1;}
+.map-label .small{letter-spacing:.2em;text-transform:uppercase;font-size:12px;margin-top:8px;color:#cfd5e2;}
+
+.cta-band{background:var(--navy-deep);padding:90px 48px;text-align:center;color:#fff;position:relative;overflow:hidden;}
+.cta-band::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(200,169,81,0.1) 0%,transparent 70%);}
+.cta-band-inner{position:relative;z-index:2;max-width:760px;margin:0 auto;}
+.cta-band h2{font-size:46px;margin-bottom:22px;color:#fff;}
+.cta-band p{color:#cfd5e2;font-size:18px;margin-bottom:36px;}
+
+footer{background:#000814;color:#9ba6bd;padding:70px 48px 30px;}
+.foot-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,0.06);}
+.foot-inner h4{color:#fff;font-family:'Inter',sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px;font-weight:600;}
+.foot-inner ul{list-style:none;}
+.foot-inner ul li{padding:6px 0;font-size:14px;}
+.foot-inner ul li a:hover{color:var(--gold);}
+.foot-brand{font-family:'Playfair Display',serif;color:#fff;font-size:22px;margin-bottom:14px;}
+.foot-brand span{color:var(--gold);}
+.foot-tag{font-size:14px;line-height:1.7;max-width:340px;}
+.foot-bottom{max-width:1240px;margin:0 auto;padding-top:30px;display:flex;justify-content:space-between;font-size:12px;color:#6a738a;flex-wrap:wrap;gap:16px;}
+
+.reveal{opacity:0;transform:translateY(28px);transition:all .9s cubic-bezier(.16,.84,.36,1);}
+.reveal.in{opacity:1;transform:translateY(0);}
+
+@media (max-width:980px){
+.nav{padding:14px 22px;}.nav-links{display:none;}.burger{display:block;}
+.hero{padding:120px 22px 60px;}.hero-inner{grid-template-columns:1fr;gap:40px;}
+section{padding:70px 22px;}.stats{padding:40px 22px;}.stats-inner{grid-template-columns:repeat(2,1fr);gap:30px;}
+.stat-num{font-size:36px;}
+.why-grid,.areas-grid{grid-template-columns:1fr;gap:40px;}
+.services-grid,.testi-grid{grid-template-columns:1fr;}
+.cta-band{padding:60px 22px;}.cta-band h2{font-size:32px;}
+.foot-inner{grid-template-columns:1fr 1fr;gap:30px;}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="/" class="brand">Theodora<span>.</span>Financial</a>
+  <div class="nav-links">
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/services/">Services</a>
+    <a href="/contact/">Contact</a>
+    <a href="/contact/" class="nav-cta">Book Consultation</a>
+  </div>
+  <button class="burger" aria-label="menu">&#9776;</button>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="kicker">New York Life &middot; Palos Verdes</span>
+      <h1>Wealth built with <em>discipline.</em><br>Protection built with <em>care.</em></h1>
+      <p class="hero-sub">I'm London Theodora, a New York Life financial professional serving families and business owners across Palos Verdes, Torrance, and the South Bay. Personal strategy. Local accountability. Backed by 180 years of New York Life strength.</p>
+      <div class="hero-ctas">
+        <a href="/contact/" class="btn btn-gold">Schedule a Consultation &rarr;</a>
+        <a href="/services/" class="btn btn-ghost">Explore Services</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>What clients work on with me</h3>
+      <ul>
+        <li>Term, whole &amp; universal life insurance</li>
+        <li>Retirement income planning</li>
+        <li>Wealth accumulation strategies</li>
+        <li>Business owner &amp; key-person coverage</li>
+        <li>College savings &amp; 529 funding</li>
+        <li>Estate &amp; legacy planning</li>
+      </ul>
+    </aside>
+  </div>
+</header>
+
+<section class="stats">
+  <div class="stats-inner">
+    <div><div class="stat-num">180</div><div class="stat-label">Years of Strength</div></div>
+    <div><div class="stat-num">AAA</div><div class="stat-label">Highest Ratings</div></div>
+    <div><div class="stat-num">$34B+</div><div class="stat-label">Dividends Paid</div></div>
+    <div><div class="stat-num">Top 100</div><div class="stat-label">Council Eligible</div></div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="why-grid">
+    <div class="why-photo reveal">LT</div>
+    <div class="reveal">
+      <div class="eyebrow">Who I am</div>
+      <h2>Built in the South Bay. Accountable to my neighbors.</h2>
+      <p>I'm not a faceless 1-800 number or an out-of-state call center. I live and work where my clients live &mdash; Palos Verdes, Torrance, Redondo. When you call, you reach me. When we meet, it's in person if you want it that way.</p>
+      <p>My approach is plain-spoken and honest. I won't recommend a product unless I'd put my own family in it. I won't oversell coverage you don't need, and I won't undersell coverage that protects what you've built. The work I do is the work I'd want done for me.</p>
+      <p>I came into this profession because I watched families I care about lose financial ground after a death, an illness, or a market they didn't understand. That doesn't have to happen. With the right plan and the right partner, you protect what matters and grow what's possible.</p>
+      <div class="signature">&mdash; London Theodora<span>Agent, New York Life Insurance Company</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head reveal">
+    <div class="eyebrow">What I do</div>
+    <h2>Services tailored to where you actually are.</h2>
+    <p>Whether you're 32 with a young family, 52 mapping a retirement path, or 62 deciding how to leave things to the next generation &mdash; these are the conversations I have every week.</p>
+  </div>
+  <div class="services-grid">
+    <a href="/services/" class="svc reveal"><div class="svc-icon">L</div><h3>Life Insurance</h3><p>Term, whole life, and universal coverage that fits your budget and your obligations. The right policy is the one that's still there 30 years from now.</p><span class="svc-link">Learn more &rarr;</span></a>
+    <a href="/services/" class="svc reveal"><div class="svc-icon">R</div><h3>Retirement Planning</h3><p>Build a paycheck for the years you choose to stop working. Annuities, IRAs, and income strategies that don't gamble with what you've earned.</p><span class="svc-link">Learn more &rarr;</span></a>
+    <a href="/services/" class="svc reveal"><div class="svc-icon">W</div><h3>Wealth Management</h3><p>Investment guidance that respects your risk tolerance, your timeline, and your taxes. Coordinated with your CPA, your attorney, and your goals.</p><span class="svc-link">Learn more &rarr;</span></a>
+    <a href="/services/" class="svc reveal"><div class="svc-icon">B</div><h3>Business Solutions</h3><p>Buy-sell funding, key-person coverage, executive benefits, and retirement plans for owner-operated businesses across the South Bay.</p><span class="svc-link">Learn more &rarr;</span></a>
+    <a href="/services/" class="svc reveal"><div class="svc-icon">E</div><h3>Education Funding</h3><p>529 plans, custodial accounts, and life insurance strategies that pay for college without sacrificing your retirement.</p><span class="svc-link">Learn more &rarr;</span></a>
+    <a href="/services/" class="svc reveal"><div class="svc-icon">S</div><h3>Estate Planning</h3><p>Coordinate with your estate attorney to fund trusts, equalize inheritances, and avoid the costly gaps that surprise too many families.</p><span class="svc-link">Learn more &rarr;</span></a>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="section-head reveal">
+    <div class="eyebrow">Voices from the South Bay</div>
+    <h2>What clients say.</h2>
+    <p>Names changed, stories real. These are families and business owners I've worked with across Palos Verdes, Torrance, and Redondo Beach.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="testi reveal"><div class="quote">&ldquo;</div><p>London walked us through three different policy structures and never once made us feel rushed. We landed on something we actually understand, which is more than we can say about the last agent we used.</p><div class="testi-author"><div class="avatar">MR</div><div><div class="testi-name">Marcus &amp; Rachel</div><div class="testi-loc">Rolling Hills Estates</div></div></div></div>
+    <div class="testi reveal"><div class="quote">&ldquo;</div><p>As a small business owner, I needed buy-sell coverage that didn't take six months and a roomful of lawyers. London made it straightforward. I've sent two partners to him since.</p><div class="testi-author"><div class="avatar">DK</div><div><div class="testi-name">David K.</div><div class="testi-loc">Torrance, CA</div></div></div></div>
+    <div class="testi reveal"><div class="quote">&ldquo;</div><p>What I appreciated most: London was the first advisor who didn't immediately try to sell me something. He asked questions for almost an hour before he ever mentioned a product. That earned my trust.</p><div class="testi-author"><div class="avatar">SC</div><div><div class="testi-name">Sandra C.</div><div class="testi-loc">Palos Verdes Estates</div></div></div></div>
+  </div>
+</section>
+
+<section class="areas">
+  <div class="areas-grid">
+    <div class="reveal">
+      <div class="eyebrow">Service Area</div>
+      <h2>Local advisor, walking distance for most South Bay families.</h2>
+      <p>I serve clients across the entire South Bay corridor in person, and meet remotely with families farther out across Los Angeles County. Whether your zip is 90274, 90505, or 90266 &mdash; let's set a time.</p>
+      <div class="zip-grid">
+        <div class="zip"><div class="zip-city">Palos Verdes</div><div class="zip-code">90274 &middot; 90275</div></div>
+        <div class="zip"><div class="zip-city">Torrance</div><div class="zip-code">90501 &ndash; 90505</div></div>
+        <div class="zip"><div class="zip-city">Redondo Beach</div><div class="zip-code">90277 &middot; 90278</div></div>
+        <div class="zip"><div class="zip-city">Manhattan Beach</div><div class="zip-code">90266</div></div>
+        <div class="zip"><div class="zip-city">Hermosa Beach</div><div class="zip-code">90254</div></div>
+        <div class="zip"><div class="zip-city">El Segundo</div><div class="zip-code">90245</div></div>
+      </div>
+    </div>
+    <div class="map-vis reveal">
+      <div class="map-label">
+        <div class="big">SB</div>
+        <div class="small">South Bay &middot; CA</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="cta-band-inner reveal">
+    <h2>A 30-minute conversation. No pitch.</h2>
+    <p>Bring your questions. I'll bring decades of New York Life materials and a notebook. If there's something to build, we'll build it. If not, you'll leave with clarity.</p>
+    <a href="/contact/" class="btn btn-gold">Book My Consultation &rarr;</a>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <div class="foot-brand">Theodora<span>.</span>Financial</div>
+      <p class="foot-tag">London Theodora is an Agent with New York Life Insurance Company. Licensed in California. Serving Palos Verdes, Torrance, Redondo Beach, Manhattan Beach, and the greater South Bay.</p>
+    </div>
+    <div><h4>Navigate</h4><ul><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/services/">Services</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="/services/">Life Insurance</a></li><li><a href="/services/">Retirement</a></li><li><a href="/services/">Wealth Management</a></li><li><a href="/services/">Business Solutions</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li>(310) 612-4002</li><li>london@theodorafinancial.com</li><li>Palos Verdes, CA</li></ul></div>
+  </div>
+  <div class="foot-bottom">
+    <span>&copy; 2026 Theodora Financial. All rights reserved.</span>
+    <span>CA Insurance Lic. # &middot; New York Life Insurance Company</span>
+  </div>
+</footer>
+
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>40);});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
